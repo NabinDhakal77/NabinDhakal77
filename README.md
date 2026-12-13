@@ -4,7 +4,7 @@ I'm a 3rd-year Informatics Engineering undergraduate at **ESTiG - Universidade P
 
 ---
 
-### 🛠️ Tech Stack
+###  Tech Stack
 
 * **Languages:** Python, Java, C, C++, JavaScript, Assembly
 * **Web & Mobile:** React Native, Flutter, Django, Firebase
