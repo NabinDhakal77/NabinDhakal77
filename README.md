@@ -1,16 +1,21 @@
-## Hi there 👋
+### Hi there, I'm Nabin 
 
-<!--
-**NabinDhakal77/NabinDhakal77** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a 3rd-year Informatics Engineering undergraduate at **ESTiG - Universidade Politécnica de Bragança (UPB)** in Portugal, passionate about building practical software, full-stack web and mobile applications, and exploring machine learning and systems engineering.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tech Stack
+
+* **Languages:** Python, Java, C, C++, JavaScript, Assembly
+* **Web & Mobile:** React Native, Flutter, Django, Firebase
+* **Data & Machine Learning:** Scikit-learn, NumPy, Pandas, Matplotlib
+* **Databases:** MySQL, MongoDB
+* **Systems & Tools:** Linux, Docker, Git, GitLab
+
+---
+
+### Current Focus
+
+*  **Building:** Full-stack web applications, cross-platform mobile apps, and academic software projects
+*  **Exploring:** Machine learning workflows, containerized environments, and system architecture
+*  **Open to:** Collaborating on open-source software, web/mobile development, and engineering projects
